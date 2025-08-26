@@ -298,6 +298,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - HuggingFace for their machine learning models
 - The React community for excellent tools and libraries
 
----
-
-Made with ❤️ by Samvit Gersappa
